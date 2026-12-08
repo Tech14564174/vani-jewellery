@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pendants & Dollars at Vani Jewellers, Vayalpad. Lakshmi pendants, stone pendants, dollars and temple charms.">
+  <title>Pendants & Dollars | Vani Jewellers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-collection="pendants">
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Vani <span>Jewellers</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#collections">Collections</a></li>
+        <li><a href="index.html#rates">Today's Rates</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact" class="btn btn-small">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container collection" id="collectionRoot"></main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Vani Jewellers, Vayalpad. Made for a web design project.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">&#10094;</button>
+    <figure class="lb-fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="collection.js"></script>
+</body>
+</html>
